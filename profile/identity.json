@@ -1,0 +1,66 @@
+{
+  "roles": [
+    "Research Fellow at CNR–ISPC",
+    "Ph.D. candidate in ICT at the University of L’Aquila"
+  ],
+  "biography": [
+    "I’m a researcher, sound engineer, and electroacoustic musician. I earned a B.A. in Electroacoustic Music Composition and an M.A. in Sound Technology, both with honors, at the “A. Casella” Conservatory in L’Aquila. My electroacoustic work received a First Prize and a Special Mention at the XV Premio Nazionale delle Arti.",
+    "My research combines computational auditory scene analysis, digital signal processing, and deep learning. I develop open-source tools for auditory modeling, audio tagging, and sound event localization. At CNR–ISPC, I reconstruct historical soundscapes for immersive museum installations through <a href=\"https://cordis.europa.eu/project/id/101233325\">PlaceMUS XR</a>.",
+    "I’ve published in <i>IEEE Transactions on Audio, Speech and Language Processing</i> and the <i>EURASIP Journal on Audio, Speech, and Music Processing</i>. I’ve also reviewed submissions for both journals, the IEEE International Symposium on the Internet of Sounds, and the Linux Audio Conference."
+  ],
+  "interests": [
+    [
+      "Digital Signal Processing (DSP)",
+      "Acoustics",
+      "Audio Tagging (AT)"
+    ],
+    [
+      "Sound Event Detection (SED) & Localization (SELD)",
+      "Computational Auditory Scene Analysis (CASA)"
+    ],
+    [
+      "Sound Ecology",
+      "Contemporary Music",
+      "Electroacoustic Music"
+    ]
+  ],
+  "contacts": {
+    "portfolio": [
+      "Portfolio",
+      "https://stefanogiacomelli.github.io/"
+    ],
+    "pdf": [
+      "CV",
+      "https://stefanogiacomelli.github.io/data/Academic_CV.pdf"
+    ],
+    "linkedin": [
+      "LinkedIn",
+      "https://www.linkedin.com/in/stefano-giacomelli-811654135"
+    ],
+    "scholar": [
+      "Google Scholar",
+      "https://scholar.google.com/citations?user=l-n0hl4AAAAJ"
+    ],
+    "orcid": [
+      "ORCID",
+      "https://orcid.org/0009-0009-0438-1748"
+    ],
+    "academia": [
+      "Academia.edu",
+      "https://univaq.academia.edu/StefanoGiacomelli"
+    ],
+    "rg": [
+      "ResearchGate",
+      "https://www.researchgate.net/profile/Stefano-Giacomelli-5"
+    ],
+    "ieee": [
+      "IEEE",
+      "https://authorprofile.ieee.org/author/341547575645570"
+    ]
+  },
+  "mail": {
+    "gmail": "stefano.giacomelli1992@gmail.com",
+    "disim": "stefano.giacomelli@graduate.univaq.it",
+    "ispc": "stefanogiacomelli1@cnr.it"
+  }
+}

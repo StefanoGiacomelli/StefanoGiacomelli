@@ -1,0 +1,77 @@
+name: Sync public profile
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile/**'
+      - 'assets/badges/**'
+      - 'assets/icons/**'
+      - '.github/workflows/sync-profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-main
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+
+      - name: Find the most recent successful portfolio deployment
+        id: source
+        run: |
+          set -euo pipefail
+          api='https://api.github.com/repos/StefanoGiacomelli/stefanogiacomelli.github.io/actions/workflows/portfolio.yml/runs'
+          sha=$(curl --fail --silent --show-error --retry 3 "$api?branch=main&status=success&per_page=1" | jq -er '.workflow_runs[0].head_sha')
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "Portfolio source: $sha" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Read public data from the deployed revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: StefanoGiacomelli/stefanogiacomelli.github.io
+          ref: ${{ steps.source.outputs.sha }}
+          path: portfolio
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /data/main.tex
+            /data/publications.bib
+            /site/content/repositories.json
+
+      - name: Verify the parser and generate Markdown
+        run: |
+          python3 -m unittest discover -s profile
+          python3 profile/build.py portfolio --refresh
+          python3 profile/build.py portfolio --check
+
+      - name: Commit only generated changes
+        run: |
+          set -euo pipefail
+          git add -- README.md assets/stats.svg profile/snapshot.json
+          if test -d assets/generated || git ls-files --error-unmatch 'assets/generated/*.svg' >/dev/null 2>&1; then
+            git add -A -- assets/generated
+          fi
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo "Profile already up to date." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync public CV, software and GitHub statistics"
+          git push origin HEAD:main

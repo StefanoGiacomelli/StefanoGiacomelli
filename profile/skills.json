@@ -1,0 +1,614 @@
+{
+  "categories": {
+    "Programming & Software Development": "Programming",
+    "Real-Time Audio DSP & Plugin Development": "Real-time audio & plugins",
+    "Scientific Computing & Machine Learning": "Scientific computing & ML",
+    "Audio, Digital Signal Processing, GUI": "DSP, analysis & GUI",
+    "VC & CI/CD, Database, Maintenance": "Engineering, CI/CD & databases",
+    "IDEs & AI": "IDEs & AI",
+    "Office": "Systems & publishing",
+    "Audio/Video and Multimedia": "Audio, video & multimedia"
+  },
+  "badges": {
+    "Python": [
+      "python",
+      83,
+      "mark"
+    ],
+    "JavaScript": [
+      "javascript",
+      103,
+      "mark"
+    ],
+    "Java": [
+      "java",
+      69,
+      "mark"
+    ],
+    "Bash": [
+      "bash",
+      72,
+      "mark"
+    ],
+    "HTML/CSS": [
+      "html-css",
+      104,
+      "mark"
+    ],
+    "MATLAB": [
+      "matlab",
+      92,
+      "mark"
+    ],
+    "Three.js": [
+      "three-js",
+      89,
+      "mark"
+    ],
+    "OpenGL": [
+      "opengl",
+      90,
+      "mark"
+    ],
+    "C++": [
+      "cplusplus",
+      65,
+      "mark"
+    ],
+    "CUDA C++": [
+      "cuda-cplusplus",
+      103,
+      "mark"
+    ],
+    "NVIDIA Warp": [
+      "nvidia-warp",
+      116,
+      "mark"
+    ],
+    "Max": [
+      "max",
+      66,
+      "mark"
+    ],
+    "Gen~": [
+      "gen-tilde",
+      73,
+      "family"
+    ],
+    "RNBO": [
+      "rnbo",
+      78,
+      "family"
+    ],
+    "Jitter": [
+      "jitter",
+      72,
+      "family"
+    ],
+    "Pure Data (Plug Data, Purr Data)": [
+      "pure-data-plug-data-purr-data",
+      226,
+      "mark"
+    ],
+    "FAUST": [
+      "faust",
+      82,
+      "mark"
+    ],
+    "JUCE": [
+      "juce",
+      75,
+      "mark"
+    ],
+    "Max SDK": [
+      "max-sdk",
+      95,
+      "mark"
+    ],
+    "Web Audio API": [
+      "web-audio-api",
+      127,
+      "mark"
+    ],
+    "Web Audio Modules (WAM)": [
+      "web-audio-modules-wam",
+      197,
+      "family"
+    ],
+    "WebAssembly": [
+      "webassembly",
+      124,
+      "mark"
+    ],
+    "NumPy": [
+      "numpy",
+      84,
+      "mark"
+    ],
+    "Numba": [
+      "numba",
+      83,
+      "mark"
+    ],
+    "CuPy": [
+      "cupy",
+      73,
+      "mark"
+    ],
+    "pandas": [
+      "pandas",
+      85,
+      "mark"
+    ],
+    "SciPy": [
+      "scipy",
+      75,
+      "mark"
+    ],
+    "Matplotlib": [
+      "matplotlib",
+      99,
+      "mark"
+    ],
+    "Seaborn": [
+      "seaborn",
+      91,
+      "mark"
+    ],
+    "scikit-learn": [
+      "scikit-learn",
+      106,
+      "mark"
+    ],
+    "PyTorch": [
+      "pytorch",
+      90,
+      "mark"
+    ],
+    "PyTorch Lightning": [
+      "pytorch-lightning",
+      148,
+      "mark"
+    ],
+    "TorchMetrics": [
+      "torchmetrics",
+      117,
+      "mark"
+    ],
+    "TorchAudio": [
+      "torchaudio",
+      109,
+      "mark"
+    ],
+    "TorchVision": [
+      "torchvision",
+      111,
+      "family"
+    ],
+    "TensorFlow": [
+      "tensorflow",
+      109,
+      "mark"
+    ],
+    "TensorBoard": [
+      "tensorboard",
+      116,
+      "family"
+    ],
+    "ONNX": [
+      "onnx",
+      77,
+      "mark"
+    ],
+    "Hugging Face": [
+      "hugging-face",
+      122,
+      "mark"
+    ],
+    "einops": [
+      "einops",
+      81,
+      "mark"
+    ],
+    "fvcore": [
+      "fvcore",
+      79,
+      "family"
+    ],
+    "torchinfo": [
+      "torchinfo",
+      94,
+      "family"
+    ],
+    "Weights & Biases": [
+      "weights-biases",
+      143,
+      "mark"
+    ],
+    "SimPy": [
+      "simpy",
+      79,
+      "mark"
+    ],
+    "CodeCarbon": [
+      "codecarbon",
+      114,
+      "mark"
+    ],
+    "psutil": [
+      "psutil",
+      74,
+      "symbol"
+    ],
+    "librosa": [
+      "librosa",
+      82,
+      "mark"
+    ],
+    "Essentia": [
+      "essentia",
+      92,
+      "mark"
+    ],
+    "soundfile": [
+      "soundfile",
+      96,
+      "symbol"
+    ],
+    "sounddevice": [
+      "sounddevice",
+      116,
+      "symbol"
+    ],
+    "PyAudio": [
+      "pyaudio",
+      91,
+      "family"
+    ],
+    "Mido": [
+      "mido",
+      70,
+      "family"
+    ],
+    "music21": [
+      "music21",
+      91,
+      "symbol"
+    ],
+    "dcase_util": [
+      "dcase-util",
+      101,
+      "symbol"
+    ],
+    "sed_eval": [
+      "sed-eval",
+      93,
+      "symbol"
+    ],
+    "TorchLibrosa": [
+      "torchlibrosa",
+      118,
+      "family"
+    ],
+    "resampy": [
+      "resampy",
+      92,
+      "symbol"
+    ],
+    "Mutagen": [
+      "mutagen",
+      92,
+      "symbol"
+    ],
+    "FFmpeg": [
+      "ffmpeg",
+      89,
+      "mark"
+    ],
+    "yt-dlp": [
+      "yt-dlp",
+      75,
+      "mark"
+    ],
+    "PyQt5": [
+      "pyqt5",
+      77,
+      "mark"
+    ],
+    "PyQt6": [
+      "pyqt6",
+      77,
+      "mark"
+    ],
+    "Git": [
+      "git",
+      59,
+      "mark"
+    ],
+    "GitHub": [
+      "github",
+      82,
+      "mark"
+    ],
+    "GitLab": [
+      "gitlab",
+      80,
+      "mark"
+    ],
+    "GitHub Actions": [
+      "github-actions",
+      129,
+      "mark"
+    ],
+    "CMake": [
+      "cmake",
+      81,
+      "mark"
+    ],
+    "SQLite": [
+      "sqlite",
+      81,
+      "mark"
+    ],
+    "ChromaDB": [
+      "chromadb",
+      105,
+      "mark"
+    ],
+    "Neo4j": [
+      "neo4j",
+      75,
+      "mark"
+    ],
+    "Sphinx": [
+      "sphinx",
+      82,
+      "mark"
+    ],
+    "Read the Docs": [
+      "read-the-docs",
+      126,
+      "mark"
+    ],
+    "uv": [
+      "uv",
+      56,
+      "mark"
+    ],
+    "Typer": [
+      "typer",
+      74,
+      "mark"
+    ],
+    "PyYAML": [
+      "pyyaml",
+      90,
+      "mark"
+    ],
+    "Pydantic": [
+      "pydantic",
+      93,
+      "mark"
+    ],
+    "pytest": [
+      "pytest",
+      78,
+      "mark"
+    ],
+    "Ruff": [
+      "ruff",
+      66,
+      "mark"
+    ],
+    "mypy": [
+      "mypy",
+      74,
+      "mark"
+    ],
+    "pytest-cov": [
+      "pytest-cov",
+      103,
+      "family"
+    ],
+    "PyPI (test)": [
+      "pypi-test",
+      101,
+      "mark"
+    ],
+    "JSON Schema": [
+      "json-schema",
+      125,
+      "mark"
+    ],
+    "HTTP/REST API": [
+      "http-rest-api",
+      132,
+      "symbol"
+    ],
+    "WebSocket": [
+      "websocket",
+      107,
+      "symbol"
+    ],
+    "AnyDesk": [
+      "anydesk",
+      94,
+      "mark"
+    ],
+    "TeamViewer": [
+      "teamviewer",
+      111,
+      "mark"
+    ],
+    "Visual Studio Code": [
+      "visual-studio-code",
+      152,
+      "mark"
+    ],
+    "PyCharm": [
+      "pycharm",
+      95,
+      "mark"
+    ],
+    "Anaconda": [
+      "anaconda",
+      101,
+      "mark"
+    ],
+    "Jupyter Notebook/JupyterLab": [
+      "jupyter-notebook-jupyterlab",
+      213,
+      "mark"
+    ],
+    "Google Colab": [
+      "google-colab",
+      120,
+      "mark"
+    ],
+    "Lightning AI Studio": [
+      "lightning-ai-studio",
+      153,
+      "mark"
+    ],
+    "Cursor": [
+      "cursor",
+      82,
+      "mark"
+    ],
+    "Google Antigravity": [
+      "google-antigravity",
+      149,
+      "mark"
+    ],
+    "Sublime Text": [
+      "sublime-text",
+      116,
+      "mark"
+    ],
+    "Claude Code (CLI, App)": [
+      "claude-code-cli-app",
+      176,
+      "mark"
+    ],
+    "OpenAI Codex": [
+      "openai-codex",
+      125,
+      "mark"
+    ],
+    "MCP": [
+      "mcp",
+      69,
+      "mark"
+    ],
+    "Skills": [
+      "skills",
+      74,
+      "symbol"
+    ],
+    "MS Windows": [
+      "ms-windows",
+      116,
+      "mark"
+    ],
+    "MacOS": [
+      "macos",
+      83,
+      "mark"
+    ],
+    "Linux": [
+      "linux",
+      74,
+      "mark"
+    ],
+    "Proxmox": [
+      "proxmox",
+      94,
+      "mark"
+    ],
+    "VMware": [
+      "vmware",
+      88,
+      "mark"
+    ],
+    "Overleaf (LaTeX)": [
+      "overleaf-latex",
+      137,
+      "mark"
+    ],
+    "BibTeX/Biber": [
+      "bibtex-biber",
+      117,
+      "family"
+    ],
+    "Zotero": [
+      "zotero",
+      80,
+      "mark"
+    ],
+    "Markdown": [
+      "markdown",
+      102,
+      "mark"
+    ],
+    "MS Office suite": [
+      "ms-office-suite",
+      129,
+      "mark"
+    ],
+    "Google Workspace": [
+      "google-workspace",
+      151,
+      "family"
+    ],
+    "REAPER": [
+      "reaper",
+      93,
+      "mark"
+    ],
+    "Ableton Live": [
+      "ableton-live",
+      115,
+      "mark"
+    ],
+    "Pro Tools": [
+      "pro-tools",
+      97,
+      "mark"
+    ],
+    "Audacity": [
+      "audacity",
+      93,
+      "mark"
+    ],
+    "Adobe Audition": [
+      "adobe-audition",
+      131,
+      "mark"
+    ],
+    "Sonic Visualiser": [
+      "sonic-visualiser",
+      135,
+      "mark"
+    ],
+    "TouchDesigner": [
+      "touchdesigner",
+      129,
+      "family"
+    ],
+    "DaVinci Resolve": [
+      "davinci-resolve",
+      136,
+      "mark"
+    ],
+    "Acousmographe": [
+      "acousmographe",
+      137,
+      "symbol"
+    ],
+    "IAnalyse": [
+      "ianalyse",
+      92,
+      "symbol"
+    ]
+  }
+}

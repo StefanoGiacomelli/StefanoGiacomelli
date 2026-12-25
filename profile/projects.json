@@ -1,0 +1,70 @@
+{
+  "extra": [
+    {
+      "slug": "torch-dae-web",
+      "title": "Torch-DAE Web",
+      "en": "Model cards and reproducible runtime profiles for Torch-DAE."
+    },
+    {
+      "slug": "torch-audio-embeddings",
+      "title": "Torch Audio Embeddings",
+      "en": "A lightweight interface for extracting neural audio embeddings."
+    },
+    {
+      "slug": "torch_vggish_yamnet",
+      "title": "Torch VGGish & YAMNet",
+      "en": "PyTorch implementations of VGGish and YAMNet."
+    },
+    {
+      "slug": "epanns_inference",
+      "title": "E-PANNs inference",
+      "en": "Run efficient pretrained audio taggers."
+    },
+    {
+      "slug": "panns_AT_inference",
+      "title": "PANNs inference",
+      "en": "Run pretrained audio neural networks for audio tagging."
+    },
+    {
+      "slug": "PRA_RIR_Conv",
+      "title": "PRA_RIR_Conv",
+      "en": "Generate time-varying room impulse responses and convolve audio."
+    },
+    {
+      "slug": "salt_exp",
+      "title": "SALT",
+      "en": "Explore a standardized taxonomy for audio event labels."
+    },
+    {
+      "slug": "Vowel_phonemes_Analysis_and_Classification_by_means_of_OCON_rectifiers_Deep_Learning_Architectures",
+      "title": "OCON vowel classification",
+      "en": "Classify vowels from formants using one network per class."
+    }
+  ],
+  "resources": {
+    "audioset-tools": {
+      "Docs": "https://github.com/StefanoGiacomelli/audioset-tools/blob/main/docs/usage.md",
+      "Dataset": "audioset_ev_v2_dataset"
+    },
+    "torch-audio-embeddings": {
+      "Paper": "audio_embeddings"
+    },
+    "PRA_RIR_Conv": {
+      "Paper": "time_varying_rir"
+    },
+    "salt_exp": {
+      "Paper": "https://arxiv.org/abs/2409.11746",
+      "Docs": "https://tpt-adasp.github.io/salt/"
+    },
+    "Vowel_phonemes_Analysis_and_Classification_by_means_of_OCON_rectifiers_Deep_Learning_Architectures": {
+      "Paper": "ocon_iscc"
+    }
+  },
+  "packages": {
+    "torch_amt": "torch-amt",
+    "torch_dae": "torch-deepaudioembedding",
+    "torch_vggish_yamnet": "torch-vggish-yamnet",
+    "epanns_inference": "epanns-inference",
+    "panns_AT_inference": "panns-AT-inference"
+  }
+}

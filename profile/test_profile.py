@@ -1,0 +1,74 @@
+import copy
+import unittest
+from unittest.mock import patch
+from xml.etree import ElementTree
+
+import build
+import cv
+import refresh
+
+
+class ProfileTests(unittest.TestCase):
+    def test_cv_fields(self):
+        rows = cv.skills(r'\cvSkillField{Live \& DSP}{Gen$\sim$, Max, Pure Data (Plug Data, Purr Data).}')
+        self.assertEqual(rows, [('Live & DSP', ['Gen~', 'Max', 'Pure Data (Plug Data, Purr Data)'])])
+
+    @patch.object(build, "warn")
+    def test_new_skill(self, warn):
+        generated = {}
+        html = build.badge('A & B', {}, generated)
+        warn.assert_called_once()
+        self.assertIn('A &amp; B', html)
+        self.assertEqual(len(generated), 1)
+        ElementTree.fromstring(next(iter(generated.values())))
+
+    def test_bibliography(self):
+        tex = r'\addtocategory{pubjournals}{key}'
+        bib = """@article{key,
+          title = {{Nested {Title} & <text>}},
+          author = {Giacomelli, Stefano and Doe, Jane},
+          journal = {IEEE Example},
+          year = {2026},
+          doi = {10.1000/example}
+        }"""
+        entry = cv.bibliography(tex, bib)['key']
+        self.assertIn('Nested Title &amp; &lt;text&gt;', build.citation(entry))
+        self.assertIn('https://doi.org/10.1000/example', build.citation(entry))
+        self.assertEqual(entry['a'], 'S. Giacomelli, J. Doe')
+        with self.assertRaises(ValueError):
+            cv.bibliography(tex, bib + '\n' + bib)
+        with self.assertRaises(ValueError):
+            cv.bibliography(tex, '')
+
+    def test_resources(self):
+        opts = {'resources': {}, 'packages': {'test': 'test'}}
+        row = dict(slug='test', paper='key', label='Docs', url='https://example.org/docs')
+        papers = {'key': {'url': 'https://example.org/paper'}}
+        html = build.resources(row, False, opts, papers, {'test': '1.2.3'})
+        self.assertLess(html.index('Paper'), html.index('Docs'))
+        self.assertLess(html.index('Docs'), html.index('PyPI/v1.2.3'))
+        self.assertNotIn('README', html)
+        self.assertNotIn('Releases', html)
+        with self.assertRaises(ValueError):
+            build.link('example', 'javascript:example')
+
+    def test_offline(self):
+        snapshot = build.load('snapshot')
+        before = copy.deepcopy(snapshot)
+        with patch.object(refresh, 'fetch', side_effect=OSError), patch('builtins.print'):
+            refresh.refresh(snapshot, build.load('projects'), [])
+        self.assertEqual(before, snapshot)
+
+    def test_stats(self):
+        xml = '<svg><title>Stats, Rank: A+</title><text>Total Commits (2026)</text>'
+        xml += ''.join(f'<text data-testid="{k}">42</text>' for k in ('stars','commits','prs','issues','contribs'))
+        parsed = refresh.parse_card((xml+'</svg>').encode())
+        self.assertEqual(parsed['rank'], 'A+')
+        self.assertEqual(parsed['year'], '2026')
+        self.assertEqual(parsed['stars'], '42')
+        with self.assertRaises(ValueError):
+            refresh.parse_card(b'<svg><text>Error</text></svg>')
+
+
+if __name__ == '__main__':
+    unittest.main()
