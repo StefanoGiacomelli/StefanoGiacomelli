@@ -55,9 +55,29 @@ class ProfileTests(unittest.TestCase):
     def test_offline(self):
         snapshot = build.load('snapshot')
         before = copy.deepcopy(snapshot)
-        with patch.object(refresh, 'fetch', side_effect=OSError), patch('builtins.print'):
+        with patch.object(refresh, 'fetch', side_effect=OSError), patch('builtins.print'), patch.dict(refresh.os.environ, {'GH_TOKEN':''}):
             refresh.refresh(snapshot, build.load('projects'), [])
         self.assertEqual(before, snapshot)
+
+    def test_legacy_widget(self):
+        svg = '<svg><text>A+</text>'
+        for name in ['Total Stars', 'Total Commits (2026)', 'Total PRs', 'Total Issues', 'Contributed to']:
+            svg += f'<text>{name}:</text><text>54</text>'
+        metrics = refresh.parse_card((svg+'</svg>').encode())
+        self.assertEqual(metrics['rank'], 'A+')
+        self.assertEqual(metrics['contribs'], '54')
+
+    @patch.dict(refresh.os.environ, {'GH_TOKEN':'test'})
+    @patch.object(refresh, 'fetch', side_effect=OSError)
+    @patch.object(refresh, 'github_metrics')
+    def test_card_fallback(self, api, fetch):
+        cache = build.load('snapshot')
+        api.return_value = dict(cache['stats']['values'])
+        del api.return_value['rank']
+        api.return_value['commits'] = '1' if api.return_value['commits'] != '1' else '2'
+        with patch('builtins.print'):
+            refresh.update_stats(cache)
+        self.assertEqual(cache['stats']['values']['rank'], 'GH')
 
     def test_stats(self):
         xml = '<svg><title>Stats, Rank: A+</title><text>Total Commits (2026)</text>'

@@ -53,11 +53,16 @@ jobs:
             /data/publications.bib
             /site/content/repositories.json
 
-      - name: Verify the parser and generate Markdown
-        run: |
-          python3 -m unittest discover -s profile
-          python3 profile/build.py portfolio --refresh
-          python3 profile/build.py portfolio --check
+      - name: Test the parser and metadata fallbacks
+        run: python3 -m unittest discover -s profile
+
+      - name: Generate the profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 profile/build.py portfolio --refresh
+
+      - name: Verify the rendered files
+        run: python3 profile/build.py portfolio --check
 
       - name: Commit only generated changes
         run: |
