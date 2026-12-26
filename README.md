@@ -6,19 +6,19 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ispc-dark.png"><img src="assets/icons/ispc.png" alt="" width="20" height="17"></picture>&nbsp;<strong>Research Fellow at CNR–ISPC</strong> &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/disim-dark.png"><img src="assets/icons/disim.png" alt="" width="14" height="17"></picture>&nbsp;Ph.D. candidate in ICT at the University of L’Aquila
 </p>
 
-I’m a researcher, sound engineer, and electroacoustic musician. I earned a B.A. in Electroacoustic Music Composition and an M.A. in Sound Technology, both with honors, at the “A. Casella” Conservatory in L’Aquila. My electroacoustic work received a First Prize and a Special Mention at the XV Premio Nazionale delle Arti.
+I’m a researcher, sound engineer, and electroacoustic music performer. I earned a B.A. in Electroacoustic Music Composition and an M.A. in Sound Technology, both with honors, at the “A. Casella” Conservatory in L’Aquila (Italy). My electroacoustic works received a First Prize and a Special Mention at the Premio Nazionale delle Arti, and were performed in reference venues (AIMI CIM, EmuFest, CRM ArteScienza etc.).
 
-My research combines computational auditory scene analysis, digital signal processing, and deep learning. I develop open-source tools for auditory modeling, audio tagging, and sound event localization. At CNR–ISPC, I reconstruct historical soundscapes for immersive museum installations through <a href="https://cordis.europa.eu/project/id/101233325">PlaceMUS XR</a>.
+My research combines Computational Auditory Scene Analysis, Digital Signal Processing, and Deep Learning. I develop open-source tools for auditory modeling, Audio Tagging (AT), Sound Event Localization & Detection (SELD) and other related tasks. At CNR–ISPC, I work on historical music soundscapes analysis and reconstruction for immersive installations and eXtended Reality applications, within the <a href="https://cordis.europa.eu/project/id/101233325">PlaceMUS XR</a> research project.
 
-I’ve published in <i>IEEE Transactions on Audio, Speech and Language Processing</i> and the <i>EURASIP Journal on Audio, Speech, and Music Processing</i>. I’ve also reviewed submissions for both journals, the IEEE International Symposium on the Internet of Sounds, and the Linux Audio Conference.
+I’ve published and reviewed in various journals (i.e.: IEEE TASLPRO, EURASIP JASM) and conferences (IEEE ISCC, IEEE IS2, EUSIPCO, LAC, WAC etc.).
 
 ---
 
 <p align="center">
   <strong>Areas of Interest</strong><br>
-  Digital Signal Processing (DSP) &nbsp;·&nbsp; Acoustics &nbsp;·&nbsp; Audio Tagging (AT)<br>
-  Sound Event Detection (SED) &amp; Localization (SELD) &nbsp;·&nbsp; Computational Auditory Scene Analysis (CASA)<br>
-  Sound Ecology &nbsp;·&nbsp; Contemporary Music &nbsp;·&nbsp; Electroacoustic Music
+  Digital Signal Processing (DSP) &nbsp;·&nbsp; Acoustics &nbsp;·&nbsp; Computational Auditory Scene Analysis (CASA)<br>
+  Sound Event Detection (SED) &amp; Localization (SELD) &nbsp;·&nbsp; Audio Tagging (AT) &nbsp;·&nbsp; Acoustic Scene Classification (ASC)<br>
+  Sound Onthologies &nbsp;·&nbsp; Sound Ecology &nbsp;·&nbsp; Contemporary Music &nbsp;·&nbsp; Electroacoustic Music
 </p>
 
 ---
@@ -154,8 +154,7 @@ I’ve published in <i>IEEE Transactions on Audio, Speech and Language Processin
 ## Get in Touch
 
 <p align="center">
-  <a href="https://stefanogiacomelli.github.io/"><img src="assets/icons/portfolio.png" alt="" width="16" height="16">&nbsp;Portfolio</a> &nbsp;·&nbsp; <a href="https://stefanogiacomelli.github.io/data/Academic_CV.pdf"><img src="assets/icons/pdf.png" alt="" width="16" height="16">&nbsp;CV</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/stefano-giacomelli-811654135"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/linkedin-dark.png"><img src="assets/icons/linkedin.png" alt="" width="16" height="16"></picture>&nbsp;LinkedIn</a><br>
-  <a href="https://scholar.google.com/citations?user=l-n0hl4AAAAJ"><img src="assets/icons/scholar.png" alt="" width="16" height="16">&nbsp;Google Scholar</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0009-0438-1748"><img src="assets/icons/orcid.png" alt="" width="16" height="16">&nbsp;ORCID</a> &nbsp;·&nbsp; <a href="https://univaq.academia.edu/StefanoGiacomelli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/academia-dark.png"><img src="assets/icons/academia.png" alt="" width="16" height="16"></picture>&nbsp;Academia.edu</a> &nbsp;·&nbsp; <a href="https://www.researchgate.net/profile/Stefano-Giacomelli-5"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/rg-dark.png"><img src="assets/icons/rg.png" alt="" width="16" height="16"></picture>&nbsp;ResearchGate</a> &nbsp;·&nbsp; <a href="https://authorprofile.ieee.org/author/341547575645570"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ieee-mark-dark.png"><img src="assets/icons/ieee-mark.png" alt="" width="14" height="13"></picture>&nbsp;IEEE</a>
+  <a href="https://stefanogiacomelli.github.io/"><img src="assets/icons/portfolio.png" alt="" width="16" height="16">&nbsp;Portfolio</a> &nbsp;·&nbsp; <a href="https://stefanogiacomelli.github.io/data/Academic_CV.pdf"><img src="assets/icons/pdf.png" alt="" width="16" height="16">&nbsp;CV</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/stefano-giacomelli-811654135"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/linkedin-dark.png"><img src="assets/icons/linkedin.png" alt="" width="16" height="16"></picture>&nbsp;LinkedIn</a>
 </p>
 
 <p align="center">
