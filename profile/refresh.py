@@ -112,19 +112,7 @@ def update_stats(snapshot):
         snapshot['stats'] = {'values':values, 'date':datetime.now(timezone.utc).date().isoformat()}
 
 
-def refresh(snapshot, config, projects):
-    try:
-        rows = json.loads(fetch('https://api.github.com/users/StefanoGiacomelli/repos?per_page=100&type=owner'))
-        counts = {r['name']: [r['stargazers_count'], r['forks_count']] for r in rows
-                  if not r['private'] and r['owner']['login'].lower() == 'stefanogiacomelli'}
-        if not counts or not all(type(v) is int and v >= 0 for pair in counts.values() for v in pair):
-            raise ValueError('Invalid repository counts')
-        for project in projects + config['extra']:
-            slug = project['slug']
-            if slug in counts:
-                snapshot['counts'][slug] = counts[slug]
-    except (OSError, ValueError, KeyError, TypeError):
-        print('::warning::Keeping saved GitHub star and fork counts.')
+def refresh(snapshot, config):
     for slug, package in config['packages'].items():
         try:
             data = json.loads(fetch('https://pypi.org/pypi/'+package+'/json'))

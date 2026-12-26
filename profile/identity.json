@@ -4,21 +4,23 @@
     "Ph.D. candidate in ICT at the University of L’Aquila"
   ],
   "biography": [
-    "I’m a researcher, sound engineer, and electroacoustic musician. I earned a B.A. in Electroacoustic Music Composition and an M.A. in Sound Technology, both with honors, at the “A. Casella” Conservatory in L’Aquila. My electroacoustic work received a First Prize and a Special Mention at the XV Premio Nazionale delle Arti.",
-    "My research combines computational auditory scene analysis, digital signal processing, and deep learning. I develop open-source tools for auditory modeling, audio tagging, and sound event localization. At CNR–ISPC, I reconstruct historical soundscapes for immersive museum installations through <a href=\"https://cordis.europa.eu/project/id/101233325\">PlaceMUS XR</a>.",
-    "I’ve published in <i>IEEE Transactions on Audio, Speech and Language Processing</i> and the <i>EURASIP Journal on Audio, Speech, and Music Processing</i>. I’ve also reviewed submissions for both journals, the IEEE International Symposium on the Internet of Sounds, and the Linux Audio Conference."
+    "I’m a researcher, sound engineer, and electroacoustic music performer. I earned a B.A. in Electroacoustic Music Composition and an M.A. in Sound Technology, both with honors, from the “A. Casella” Conservatory in L’Aquila, Italy. My electroacoustic works have won first prize and a special mention at the Premio Nazionale delle Arti. They’ve been performed at events including AIMI’s Colloquio di Informatica Musicale (CIM), EMUFestSABINA, and CRM’s ArteScienza.",
+    "My research combines computational auditory scene analysis, digital signal processing, and deep learning. I develop open-source tools for auditory modeling, audio tagging (AT), sound event localization and detection (SELD), and related tasks. At CNR–ISPC, I analyze and reconstruct historical musical soundscapes for immersive installations and extended reality (XR) applications as part of the <a href=\"https://cordis.europa.eu/project/id/101233325\">PlaceMUS XR</a> research project.",
+    "I’ve published in IEEE TASLP and EURASIP JASMP and reviewed manuscripts for both journals. My conference contributions include papers at IEEE ISCC, IEEE IS², and the Web Audio Conference (WAC), as well as a poster at EUSIPCO. I’ve also reviewed submissions for IEEE IS², the NGMSE workshop at IEEE ISCC, and the Linux Audio Conference (LAC)."
   ],
   "interests": [
     [
       "Digital Signal Processing (DSP)",
       "Acoustics",
-      "Audio Tagging (AT)"
-    ],
-    [
-      "Sound Event Detection (SED) & Localization (SELD)",
       "Computational Auditory Scene Analysis (CASA)"
     ],
     [
+      "Sound Event Detection (SED) & Localization (SELD)",
+      "Audio Tagging (AT)",
+      "Acoustic Scene Classification (ASC)"
+    ],
+    [
+      "Sound Ontologies",
       "Sound Ecology",
       "Contemporary Music",
       "Electroacoustic Music"

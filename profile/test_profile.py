@@ -44,7 +44,7 @@ class ProfileTests(unittest.TestCase):
         opts = {'resources': {}, 'packages': {'test': 'test'}}
         row = dict(slug='test', paper='key', label='Docs', url='https://example.org/docs')
         papers = {'key': {'url': 'https://example.org/paper'}}
-        html = build.resources(row, False, opts, papers, {'test': '1.2.3'})
+        html = build.resources(row, opts, papers, {'test': '1.2.3'})
         self.assertLess(html.index('Paper'), html.index('Docs'))
         self.assertLess(html.index('Docs'), html.index('PyPI/v1.2.3'))
         self.assertNotIn('README', html)
@@ -52,11 +52,35 @@ class ProfileTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             build.link('example', 'javascript:example')
 
+    def test_main_projects_only(self):
+        row = dict(slug='demo', title='Demo', en='Description')
+        config = {'resources': {}, 'packages': {}}
+        cache = {'versions': {}}
+        html = ''.join(build.projects([row], {}, config, cache))
+        self.assertEqual(html.count('<table>'), 1)
+        self.assertIn('### Main Projects', html)
+        self.assertIn('demo">Demo</a></strong></td>', html)
+        self.assertNotIn('Other Software', html)
+        self.assertNotIn('☆', html)
+        self.assertNotIn('fork', html)
+        with self.assertRaises(ValueError):
+            build.projects([row, dict(row, slug='DEMO')], {}, config, cache)
+
+    def test_profile_links(self):
+        person = build.load('identity')
+        contact = ''.join(build.contact(person))
+        publications = ''.join(build.publications({}, person))
+        for key in ('scholar', 'orcid', 'academia', 'rg', 'ieee'):
+            url = person['contacts'][key][1]
+            self.assertIn(url, publications)
+            self.assertNotIn(url, contact)
+        self.assertIn('assets/stats.svg', contact)
+
     def test_offline(self):
         snapshot = build.load('snapshot')
         before = copy.deepcopy(snapshot)
         with patch.object(refresh, 'fetch', side_effect=OSError), patch('builtins.print'), patch.dict(refresh.os.environ, {'GH_TOKEN':''}):
-            refresh.refresh(snapshot, build.load('projects'), [])
+            refresh.refresh(snapshot, build.load('projects'))
         self.assertEqual(before, snapshot)
 
     def test_legacy_widget(self):

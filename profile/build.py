@@ -122,7 +122,7 @@ def tools(rows, generated):
     return answer
 
 
-def resources(row, other, config, papers, versions):
+def resources(row, config, papers, versions):
     slug = row['slug']
     urls = dict(config['resources'].get(slug, {}))
     if row.get('paper'):
@@ -145,8 +145,6 @@ def resources(row, other, config, papers, versions):
         version = versions.get(slug)
         text = 'PyPI/v'+version if version else 'PyPI'
         out.append(link(esc(text), 'https://pypi.org/project/'+package+'/'))
-    if other:
-        out.append(link('README', GITHUB+slug+'#readme'))
     return '<br>'.join(out) or '—'
 
 
@@ -154,28 +152,19 @@ def projects(main, papers, config, cache):
     sections = [title('software','Open Source Tools & Frameworks')]
     if not main:
         raise ValueError('No portfolio repositories')
-    names = {p['slug'].lower() for p in main}
-    extra = [p for p in config['extra'] if p['slug'].lower() not in names]
     seen = set()
-    for other, heading, rows in [(False,'Main Projects',main),(True,'Other Software & Projects',extra)]:
-        if not rows:
-            continue
-        table = []
-        for row in rows:
-            slug = row['slug']
-            if not re.fullmatch(r'[\w.-]+', slug, re.ASCII) or slug.lower() in seen:
-                raise ValueError('Invalid or duplicate repository')
-            seen.add(slug.lower())
-            name = link(esc(row['title']), GITHUB+slug)
-            stats = ''
-            if slug in cache['counts']:
-                stars, forks = cache['counts'][slug]
-                stats = f'<br>☆ {int(stars)} · {int(forks)} fork'+('' if forks == 1 else 's')
-            links = resources(row, other, config, papers, cache['versions'])
-            table.append(f"<tr><td><strong>{name}</strong>{stats}</td><td>{esc(row['en'])}</td><td>{links}</td></tr>")
-        sections += ['### '+heading,
-                     '<table>\n<thead><tr><th>Repository</th><th>About</th><th>Resources</th></tr></thead>\n'
-                     '<tbody>\n'+'\n'.join(table)+'\n</tbody>\n</table>']
+    table = []
+    for row in main:
+        slug = row['slug']
+        if not re.fullmatch(r'[\w.-]+', slug, re.ASCII) or slug.lower() in seen:
+            raise ValueError('Invalid or duplicate repository')
+        seen.add(slug.lower())
+        name = link(esc(row['title']), GITHUB+slug)
+        links = resources(row, config, papers, cache['versions'])
+        table.append(f"<tr><td><strong>{name}</strong></td><td>{esc(row['en'])}</td><td>{links}</td></tr>")
+    sections += ['### Main Projects',
+                 '<table>\n<thead><tr><th>Repository</th><th>About</th><th>Resources</th></tr></thead>\n'
+                 '<tbody>\n'+'\n'.join(table)+'\n</tbody>\n</table>']
     return sections
 
 
@@ -216,8 +205,7 @@ def contact(person):
     addresses = [icon(key)+f'<a href="mailto:{esc(mail)}">{esc(mail)}</a>'
                  for key, mail in person['mail'].items()]
     return [title('contact','Get in Touch'),
-            centered([profiles(person, 'portfolio pdf linkedin'),
-                      profiles(person, 'scholar orcid academia rg ieee')]),
+            centered([profiles(person, 'portfolio pdf linkedin')]),
             centered(addresses), title('analytics','GitHub Stats'),
             centered([link('<img src="assets/stats.svg" width="495" alt="Stefano Giacomelli’s GitHub Stats">',
                            STATS_URL.split('&text_color=')[0])])]
@@ -247,8 +235,7 @@ def main():
     args = parser.parse_args()
     cache = load('snapshot')
     if args.refresh:
-        projects = json.loads((args.portfolio/'site/content/repositories.json').read_text())
-        refresh(cache, load('projects'), projects)
+        refresh(cache, load('projects'))
     content, generated = render(args.portfolio, cache)
     metrics = {k:esc(v) for k,v in cache['stats']['values'].items()}
     card = (HERE/'card.svg').read_text().format(date=esc(cache['stats']['date']), **metrics)

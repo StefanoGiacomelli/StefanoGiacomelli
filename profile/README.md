@@ -16,7 +16,7 @@ The workflow reads three files at the revision of the latest successful portfoli
 | Publication metadata, author order and DOIs | Portfolio → data/publications.bib |
 | Featured software, order, titles, summaries and research links | Portfolio → site/content/repositories.json |
 | Roles, first-person bio, interests, contact links and email | [identity.json](identity.json) |
-| Other software, resource overrides and PyPI package names | [projects.json](projects.json) |
+| Resource overrides and PyPI package names | [projects.json](projects.json) |
 | Category labels and badge artwork mappings | [skills.json](skills.json) |
 | Logo dimensions | [icons.json](icons.json) |
 
@@ -24,9 +24,9 @@ Roles, bio and interests are editorial. Review them when your academic status ch
 
 ## Projects and publications
 
-The public project's slug is its GitHub repository name. Keep the display title separate. Main projects inherit the portfolio's order. Adding an extra project to the portfolio automatically removes its duplicate from the secondary table. Add a new secondary entry with slug, title and en fields.
+The public project's slug is its GitHub repository name. Keep the display title separate. Main projects inherit the portfolio's order. Only the repositories selected in the portfolio appear in the table.
 
-For additional resources, map a slug to Paper, Docs or Dataset in projects.json. Each value may be an HTTPS address or a BibTeX key. Portfolio paper and dataset links take priority. Packages map to public PyPI distribution names. Only secondary projects get README links.
+For additional resources, map a slug to Paper, Docs or Dataset in projects.json. Each value may be an HTTPS address or a BibTeX key. Portfolio paper and dataset links take priority. Packages map to public PyPI distribution names.
 
 The parser expects braced BibTeX fields, one per line, and the same category macros as the portfolio. Every cited key must appear exactly once. Missing keys, duplicate DOIs and unknown categories stop publication. A missing venue logo leaves the citation visible and emits a warning.
 
@@ -48,7 +48,8 @@ python3 profile/build.py ../stefanogiacomelli.github.io
 python3 profile/build.py ../stefanogiacomelli.github.io --check
 ```
 
-Add `--refresh` to the build command for an online refresh. Otherwise builds reuse [snapshot.json](snapshot.json). GitHub star and fork counts, stable PyPI versions and the [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) card each retain their previous verified values on a failed request. The card date records the last change in its displayed data. The local SVG is rebuilt from the numeric fields, rank and [template](card.svg).
+Add `--refresh` to the build command for an online refresh. Otherwise builds reuse [snapshot.json](snapshot.json). Stable PyPI versions and the [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) card each retain their previous verified values on a failed request. The card date records the last change in its displayed data. The local SVG is rebuilt from the numeric fields, rank and [template](card.svg).
 
 Actions commits generated changes only. On failure check the Actions log and fix the source, then rerun the workflow. If a scheduled workflow is disabled, re-enable it from the Actions page. To roll back a change, revert the corresponding source commit before regenerating.
-\nIf the public widget is unavailable, Actions checks the public counts through the GitHub GraphQL API. When these change, the card displays GH in place of the provider’s grade until the widget returns. The workflow uses its built-in repository token only with GitHub.\n
+
+If the public widget is unavailable, Actions checks the public counts through the GitHub GraphQL API. When these change, the card displays GH in place of the provider’s grade until the widget returns. The workflow uses its built-in repository token only with GitHub.

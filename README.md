@@ -6,11 +6,11 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/ispc-dark.png"><img src="assets/icons/ispc.png" alt="" width="20" height="17"></picture>&nbsp;<strong>Research Fellow at CNR–ISPC</strong> &nbsp;·&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/disim-dark.png"><img src="assets/icons/disim.png" alt="" width="14" height="17"></picture>&nbsp;Ph.D. candidate in ICT at the University of L’Aquila
 </p>
 
-I’m a researcher, sound engineer, and electroacoustic music performer. I earned a B.A. in Electroacoustic Music Composition and an M.A. in Sound Technology, both with honors, at the “A. Casella” Conservatory in L’Aquila (Italy). My electroacoustic works received a First Prize and a Special Mention at the Premio Nazionale delle Arti, and were performed in reference venues (AIMI CIM, EmuFest, CRM ArteScienza etc.).
+I’m a researcher, sound engineer, and electroacoustic music performer. I earned a B.A. in Electroacoustic Music Composition and an M.A. in Sound Technology, both with honors, from the “A. Casella” Conservatory in L’Aquila, Italy. My electroacoustic works have won first prize and a special mention at the Premio Nazionale delle Arti. They’ve been performed at events including AIMI’s Colloquio di Informatica Musicale (CIM), EMUFestSABINA, and CRM’s ArteScienza.
 
-My research combines Computational Auditory Scene Analysis, Digital Signal Processing, and Deep Learning. I develop open-source tools for auditory modeling, Audio Tagging (AT), Sound Event Localization & Detection (SELD) and other related tasks. At CNR–ISPC, I work on historical music soundscapes analysis and reconstruction for immersive installations and eXtended Reality applications, within the <a href="https://cordis.europa.eu/project/id/101233325">PlaceMUS XR</a> research project.
+My research combines computational auditory scene analysis, digital signal processing, and deep learning. I develop open-source tools for auditory modeling, audio tagging (AT), sound event localization and detection (SELD), and related tasks. At CNR–ISPC, I analyze and reconstruct historical musical soundscapes for immersive installations and extended reality (XR) applications as part of the <a href="https://cordis.europa.eu/project/id/101233325">PlaceMUS XR</a> research project.
 
-I’ve published and reviewed in various journals (i.e.: IEEE TASLPRO, EURASIP JASM) and conferences (IEEE ISCC, IEEE IS2, EUSIPCO, LAC, WAC etc.).
+I’ve published in IEEE TASLP and EURASIP JASMP and reviewed manuscripts for both journals. My conference contributions include papers at IEEE ISCC, IEEE IS², and the Web Audio Conference (WAC), as well as a poster at EUSIPCO. I’ve also reviewed submissions for IEEE IS², the NGMSE workshop at IEEE ISCC, and the Linux Audio Conference (LAC).
 
 ---
 
@@ -18,7 +18,7 @@ I’ve published and reviewed in various journals (i.e.: IEEE TASLPRO, EURASIP J
   <strong>Areas of Interest</strong><br>
   Digital Signal Processing (DSP) &nbsp;·&nbsp; Acoustics &nbsp;·&nbsp; Computational Auditory Scene Analysis (CASA)<br>
   Sound Event Detection (SED) &amp; Localization (SELD) &nbsp;·&nbsp; Audio Tagging (AT) &nbsp;·&nbsp; Acoustic Scene Classification (ASC)<br>
-  Sound Onthologies &nbsp;·&nbsp; Sound Ecology &nbsp;·&nbsp; Contemporary Music &nbsp;·&nbsp; Electroacoustic Music
+  Sound Ontologies &nbsp;·&nbsp; Sound Ecology &nbsp;·&nbsp; Contemporary Music &nbsp;·&nbsp; Electroacoustic Music
 </p>
 
 ---
@@ -56,29 +56,13 @@ I’ve published and reviewed in various journals (i.e.: IEEE TASLPRO, EURASIP J
 <table>
 <thead><tr><th>Repository</th><th>About</th><th>Resources</th></tr></thead>
 <tbody>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/torch_amt">Torch-AMT</a></strong><br>☆ 3 · 2 forks</td><td>Differentiable models of human hearing for training and evaluating audio systems in PyTorch.</td><td><a href="https://doi.org/10.1109/ISCC70364.2026.11739932">Paper</a><br><a href="https://torch-amt.readthedocs.io/">Docs</a><br><a href="https://pypi.org/project/torch-amt/">PyPI/v0.2.0</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/torch_dae">Torch-DAE</a></strong><br>☆ 0 · 0 forks</td><td>Load and compare deep audio embedding models through a common Python interface.</td><td><a href="https://torch-dae.readthedocs.io/en/stable/">Docs</a><br><a href="https://pypi.org/project/torch-deepaudioembedding/">PyPI/v0.2.0</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/audioset-tools">AudioSet-Tools</a></strong><br>☆ 4 · 1 fork</td><td>Filter and rebalance AudioSet, AudioSet Strong and VGGSound metadata using a shared sound taxonomy.</td><td><a href="https://doi.org/10.1186/s13636-025-00436-z">Paper</a><br><a href="https://github.com/StefanoGiacomelli/audioset-tools/blob/main/docs/usage.md">Docs</a><br><a href="https://doi.org/10.5281/zenodo.18668076">Dataset</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/gpat_framework">gpat_framework</a></strong><br>☆ 0 · 0 forks</td><td>Compare 18 pretrained audio taggers in PyTorch. Profile their computational cost and run inference on live audio.</td><td><a href="https://doi.org/10.1109/TASLPRO.2026.3703169">Paper</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/spatial_gpat">AT2SELD</a></strong><br>☆ 2 · 0 forks</td><td>A spatial extension to audio tagging that detects simultaneous sounds and estimates their direction.</td><td><a href="https://doi.org/10.48550/arXiv.2606.27751">Paper</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/e2panns">E2PANNs</a></strong><br>☆ 1 · 0 forks</td><td>Real-time siren detection for emergency vehicles, from audio tagging to embedded inference.</td><td><a href="https://doi.org/10.1109/TASLPRO.2026.3703169">Paper</a><br><a href="https://doi.org/10.5281/zenodo.18668076">Dataset</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/StrumKANet">StrumKANet</a></strong><br>☆ 0 · 0 forks</td><td>Neural architecture search for recognizing guitar strumming patterns in pop and rock recordings.</td><td><a href="https://doi.org/10.1109/IS264627.2025.11284580">Paper</a><br><a href="https://doi.org/10.5281/zenodo.15862786">Dataset</a></td></tr>
-</tbody>
-</table>
-
-### Other Software & Projects
-
-<table>
-<thead><tr><th>Repository</th><th>About</th><th>Resources</th></tr></thead>
-<tbody>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/torch-dae-web">Torch-DAE Web</a></strong><br>☆ 0 · 0 forks</td><td>Model cards and reproducible runtime profiles for Torch-DAE.</td><td><a href="https://github.com/StefanoGiacomelli/torch-dae-web#readme">README</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/torch-audio-embeddings">Torch Audio Embeddings</a></strong><br>☆ 0 · 1 fork</td><td>A lightweight interface for extracting neural audio embeddings.</td><td><a href="https://doi.org/10.1109/ISCC65549.2025.11326439">Paper</a><br><a href="https://github.com/StefanoGiacomelli/torch-audio-embeddings#readme">README</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/torch_vggish_yamnet">Torch VGGish &amp; YAMNet</a></strong><br>☆ 5 · 1 fork</td><td>PyTorch implementations of VGGish and YAMNet.</td><td><a href="https://pypi.org/project/torch-vggish-yamnet/">PyPI/v0.2.1</a><br><a href="https://github.com/StefanoGiacomelli/torch_vggish_yamnet#readme">README</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/epanns_inference">E-PANNs inference</a></strong><br>☆ 0 · 0 forks</td><td>Run efficient pretrained audio taggers.</td><td><a href="https://pypi.org/project/epanns-inference/">PyPI/v0.1.1</a><br><a href="https://github.com/StefanoGiacomelli/epanns_inference#readme">README</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/panns_AT_inference">PANNs inference</a></strong><br>☆ 0 · 0 forks</td><td>Run pretrained audio neural networks for audio tagging.</td><td><a href="https://pypi.org/project/panns-AT-inference/">PyPI/v0.1.4</a><br><a href="https://github.com/StefanoGiacomelli/panns_AT_inference#readme">README</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/PRA_RIR_Conv">PRA_RIR_Conv</a></strong><br>☆ 0 · 0 forks</td><td>Generate time-varying room impulse responses and convolve audio.</td><td><a href="https://doi.org/10.5281/zenodo.14193309">Paper</a><br><a href="https://github.com/StefanoGiacomelli/PRA_RIR_Conv#readme">README</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/salt_exp">SALT</a></strong><br>☆ 0 · 0 forks</td><td>Explore a standardized taxonomy for audio event labels.</td><td><a href="https://arxiv.org/abs/2409.11746">Paper</a><br><a href="https://tpt-adasp.github.io/salt/">Docs</a><br><a href="https://github.com/StefanoGiacomelli/salt_exp#readme">README</a></td></tr>
-<tr><td><strong><a href="https://github.com/StefanoGiacomelli/Vowel_phonemes_Analysis_and_Classification_by_means_of_OCON_rectifiers_Deep_Learning_Architectures">OCON vowel classification</a></strong><br>☆ 0 · 0 forks</td><td>Classify vowels from formants using one network per class.</td><td><a href="https://doi.org/10.1109/ISCC61673.2024.10733621">Paper</a><br><a href="https://github.com/StefanoGiacomelli/Vowel_phonemes_Analysis_and_Classification_by_means_of_OCON_rectifiers_Deep_Learning_Architectures#readme">README</a></td></tr>
+<tr><td><strong><a href="https://github.com/StefanoGiacomelli/torch_amt">Torch-AMT</a></strong></td><td>Differentiable models of human hearing for training and evaluating audio systems in PyTorch.</td><td><a href="https://doi.org/10.1109/ISCC70364.2026.11739932">Paper</a><br><a href="https://torch-amt.readthedocs.io/">Docs</a><br><a href="https://pypi.org/project/torch-amt/">PyPI/v0.2.0</a></td></tr>
+<tr><td><strong><a href="https://github.com/StefanoGiacomelli/torch_dae">Torch-DAE</a></strong></td><td>Load and compare deep audio embedding models through a common Python interface.</td><td><a href="https://torch-dae.readthedocs.io/en/stable/">Docs</a><br><a href="https://pypi.org/project/torch-deepaudioembedding/">PyPI/v0.2.0</a></td></tr>
+<tr><td><strong><a href="https://github.com/StefanoGiacomelli/audioset-tools">AudioSet-Tools</a></strong></td><td>Filter and rebalance AudioSet, AudioSet Strong and VGGSound metadata using a shared sound taxonomy.</td><td><a href="https://doi.org/10.1186/s13636-025-00436-z">Paper</a><br><a href="https://github.com/StefanoGiacomelli/audioset-tools/blob/main/docs/usage.md">Docs</a><br><a href="https://doi.org/10.5281/zenodo.18668076">Dataset</a></td></tr>
+<tr><td><strong><a href="https://github.com/StefanoGiacomelli/gpat_framework">gpat_framework</a></strong></td><td>Compare 18 pretrained audio taggers in PyTorch. Profile their computational cost and run inference on live audio.</td><td><a href="https://doi.org/10.1109/TASLPRO.2026.3703169">Paper</a></td></tr>
+<tr><td><strong><a href="https://github.com/StefanoGiacomelli/spatial_gpat">AT2SELD</a></strong></td><td>A spatial extension to audio tagging that detects simultaneous sounds and estimates their direction.</td><td><a href="https://doi.org/10.48550/arXiv.2606.27751">Paper</a></td></tr>
+<tr><td><strong><a href="https://github.com/StefanoGiacomelli/e2panns">E2PANNs</a></strong></td><td>Real-time siren detection for emergency vehicles, from audio tagging to embedded inference.</td><td><a href="https://doi.org/10.1109/TASLPRO.2026.3703169">Paper</a><br><a href="https://doi.org/10.5281/zenodo.18668076">Dataset</a></td></tr>
+<tr><td><strong><a href="https://github.com/StefanoGiacomelli/StrumKANet">StrumKANet</a></strong></td><td>Neural architecture search for recognizing guitar strumming patterns in pop and rock recordings.</td><td><a href="https://doi.org/10.1109/IS264627.2025.11284580">Paper</a><br><a href="https://doi.org/10.5281/zenodo.15862786">Dataset</a></td></tr>
 </tbody>
 </table>
 
